@@ -5,16 +5,5 @@
       "src": "app/public/**",
       "use": "@vercel/static"
     }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "/app/public/$1"
-    },
-    {
-      "src": "/",
-      "dest": "/app/public/index.html"
-    }
   ]
 }
- 
