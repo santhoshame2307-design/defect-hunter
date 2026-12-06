@@ -6,37 +6,18 @@ const path = require('path');
 const app = express();
 app.use(cors());
 app.use(express.json());
-app.use(express.static(path.join(__dirname, 'app/public')));
+app.use(express.static(path.join(__dirname, 'app', 'public')));
 
 const DB = {
-  host: 'localhost',
+  host: '127.0.0.1',
   user: 'root',
-  password: '',       // change to your MySQL password
+  password: '',
   database: 'quality_detectives'
 };
 
 async function getDb() {
   return mysql.createConnection(DB);
 }
-
-// Setup table on start
-(async () => {
-  const db = await getDb();
-  await db.execute(`
-    CREATE TABLE IF NOT EXISTS leaderboard (
-      id INT AUTO_INCREMENT PRIMARY KEY,
-      name VARCHAR(100) NOT NULL,
-      division VARCHAR(100) NOT NULL,
-      score INT NOT NULL,
-      found INT NOT NULL,
-      accuracy INT NOT NULL,
-      elapsed_seconds DECIMAL(6,1) NOT NULL,
-      played_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-    )
-  `);
-  await db.end();
-  console.log('DB ready');
-})();
 
 app.post('/api/score', async (req, res) => {
   const { name, division, score, found, accuracy, elapsed_seconds } = req.body;
@@ -59,5 +40,24 @@ app.get('/api/leaderboard', async (req, res) => {
   res.json(rows);
 });
 
-const PORT = 8080;
-app.listen(PORT, () => console.log(`Running at http://localhost:${PORT}`));
+(async () => {
+  const db = await getDb();
+  await db.execute(`
+    CREATE TABLE IF NOT EXISTS leaderboard (
+      id INT AUTO_INCREMENT PRIMARY KEY,
+      name VARCHAR(100) NOT NULL,
+      division VARCHAR(100) NOT NULL,
+      score INT NOT NULL,
+      found INT NOT NULL,
+      accuracy INT NOT NULL,
+      elapsed_seconds DECIMAL(6,1) NOT NULL,
+      played_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    )
+  `);
+  await db.end();
+  console.log('DB ready');
+  app.listen(8080, () => console.log('Running at http://localhost:8080'));
+})().catch(err => {
+  console.error('Failed to connect to MySQL:', err.message);
+  process.exit(1);
+});
