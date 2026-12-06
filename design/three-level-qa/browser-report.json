@@ -1,0 +1,163 @@
+{
+  "hard_initial": {
+    "comparison": {
+      "changedTargetIds": [
+        "document",
+        "tool",
+        "binder",
+        "status",
+        "mug",
+        "chair",
+        "clock"
+      ],
+      "unchangedBackground": true
+    },
+    "variants": {
+      "document": {
+        "a": "present",
+        "b": "missing"
+      },
+      "tool": {
+        "a": 0,
+        "b": 1.5707963267948966
+      },
+      "binder": {
+        "a": 3,
+        "b": 2
+      },
+      "status": {
+        "a": "#22a783",
+        "b": "#d89b32"
+      },
+      "mug": {
+        "a": "present",
+        "b": "missing"
+      },
+      "chair": {
+        "a": 2.9,
+        "b": 4
+      },
+      "clock": {
+        "a": -1.5707963267948966,
+        "b": 1.0471975511965976
+      }
+    },
+    "camera": [
+      12,
+      12,
+      14.999999999999998
+    ],
+    "target": [
+      0,
+      0.8,
+      0
+    ],
+    "calls": [
+      103,
+      102
+    ],
+    "points": {
+      "status": {
+        "x": 1129.7128342418976,
+        "y": 721.7850893121949,
+        "visible": true,
+        "hit": "status"
+      },
+      "document": {
+        "x": 1008.5612599382886,
+        "y": 693.2076904386373,
+        "visible": true,
+        "hit": "document"
+      },
+      "tool": {
+        "x": 940.0720491948714,
+        "y": 726.8075650366684,
+        "visible": true,
+        "hit": "tool"
+      },
+      "binder": {
+        "x": 1221.7295189965155,
+        "y": 748.8317084542334,
+        "visible": true,
+        "hit": "binder"
+      },
+      "mug": {
+        "x": 1133.4971184344222,
+        "y": 736.177247341388,
+        "visible": true,
+        "hit": "mug"
+      },
+      "chair": {
+        "x": 1094.2771227777068,
+        "y": 860.7948752765328,
+        "visible": true,
+        "hit": "chair"
+      },
+      "clock": {
+        "x": 1127.9182298117387,
+        "y": 666.7367654198854,
+        "visible": true,
+        "hit": "clock"
+      }
+    }
+  },
+  "desktop": "PASS: all15 via coordinates; start/intro/progression; pause; confirmation/cancel/restart; duplicates; Medium observation/inactive hit/replay/freeze; Hard raycast/rotate/zoom/pan; final1500",
+  "hard_found_viewpoints": {
+    "status": "overview",
+    "document": "overview",
+    "tool": "overview",
+    "binder": "overview",
+    "mug": "overview",
+    "chair": "overview",
+    "clock": "overview"
+  },
+  "session": [
+    {
+      "index": 0,
+      "found": [
+        "check",
+        "pencils",
+        "folder"
+      ],
+      "score": 300,
+      "elapsed": 2557,
+      "attempts": 3,
+      "accuracy": 100,
+      "endedBy": "found"
+    },
+    {
+      "index": 1,
+      "found": [
+        "fan",
+        "transfer",
+        "parcel",
+        "indicator",
+        "trolley"
+      ],
+      "score": 500,
+      "elapsed": 11855.700000000186,
+      "attempts": 6,
+      "accuracy": 83,
+      "endedBy": "found"
+    },
+    {
+      "index": 2,
+      "found": [
+        "status",
+        "document",
+        "tool",
+        "binder",
+        "mug",
+        "chair",
+        "clock"
+      ],
+      "score": 700,
+      "elapsed": 3796.399999999907,
+      "attempts": 7,
+      "accuracy": 100,
+      "endedBy": "found"
+    }
+  ],
+  "timeouts": "PASS: 45/60/120 seconds, zero route, no extra levels",
+  "page_errors": []
+}

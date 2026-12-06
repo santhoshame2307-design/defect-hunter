@@ -1,0 +1,10 @@
+{
+  "differences": 3,
+  "changed_pixels": [
+    136,
+    322,
+    2233
+  ],
+  "outside_regions": 0,
+  "result": "PASS"
+}

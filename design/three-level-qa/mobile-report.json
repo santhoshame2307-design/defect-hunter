@@ -1,0 +1,10 @@
+{
+  "mobile": "PASS: touch all15, stepped animation, stacked 3D views, touch orbit, zoom/view controls, session1500",
+  "reduced_motion": "PASS: explicit frame stepping, five selectable animated discrepancies",
+  "page_errors": [],
+  "additional_widths": [
+    320,
+    768,
+    1024
+  ]
+}

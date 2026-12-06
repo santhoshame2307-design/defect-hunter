@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<rect width="800" height="600" fill="#edf5f7"/>
+<path d="M0 465H800V600H0Z" fill="#d7e6eb"/><path d="M0 465H800" stroke="#b4cbd4" stroke-width="3"/>
+<path d="M0 530H800M0 588H800M90 465L20 600M310 465L280 600M540 465L562 600M742 465L800 600" stroke="#c5d9df" stroke-width="2"/>
+<!-- window and pale city silhouettes -->
+<rect x="40" y="47" width="292" height="195" rx="7" fill="#fff" stroke="#99b6c4" stroke-width="4"/>
+<path d="M51 58H321V229H51Z" fill="#d9f0f8"/>
+<path d="M51 229V177H79V153H109V186H141V166H174V229M199 229V182H227V143H259V171H285V193H321V229" fill="#bddde8"/>
+<circle cx="271" cy="100" r="22" fill="#f7fcfd"/>
+<path d="M185 52V235M46 151H327" stroke="#fff" stroke-width="8"/>
+<rect x="30" y="239" width="312" height="10" rx="4" fill="#8aadb9"/>
+<!-- quality board -->
+<rect x="402" y="52" width="178" height="198" rx="8" fill="#b6ccd5"/>
+<rect x="409" y="59" width="164" height="184" rx="5" fill="#fff"/>
+<rect x="426" y="76" width="130" height="23" rx="4" fill="#173d54"/>
+<text x="491" y="92" fill="#fff" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="2">QUALITY</text>
+<g fill="#eff5f7" stroke="#9cb7c2" stroke-width="2"><rect x="437" y="113" width="26" height="25" rx="3"/><rect x="437" y="151" width="26" height="25" rx="3"/><rect x="437" y="189" width="26" height="25" rx="3"/></g>
+<g fill="none" stroke="#0489b2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M443 124L449 130L459 119"/><path d="M443 162L449 168L459 157"/><path d="M443 200L449 206L459 195"/></g>
+<path d="M478 119H549M478 129H534M478 157H549M478 167H532M478 195H549M478 205H537" stroke="#b8ccd4" stroke-width="4" stroke-linecap="round"/>
+<!-- clock -->
+<circle cx="665" cy="98" r="45" fill="#fff" stroke="#244d63" stroke-width="6"/>
+<path d="M665 61V68M702 98H695M665 135V128M628 98H635" stroke="#698b9c" stroke-width="3"/>
+<path d="M665 98V72" stroke="#244d63" stroke-width="4" stroke-linecap="round"/>
+<path d="M665 98L643 98" stroke="#244d63" stroke-width="5" stroke-linecap="round"/><circle cx="665" cy="98" r="5" fill="#0489b2"/>
+<!-- left small plant -->
+<path d="M38 371Q65 340 46 298Q19 321 38 371M42 351Q65 315 80 334Q88 357 42 372" fill="#548f8c"/>
+<path d="M40 378V337" stroke="#326c72" stroke-width="3"/><path d="M17 372H65L58 414H25Z" fill="#a4c3ce"/>
+<!-- storage -->
+<rect x="621" y="250" width="147" height="270" rx="6" fill="#abc4d0" stroke="#7799aa" stroke-width="3"/>
+<rect x="631" y="260" width="127" height="106" fill="#d9e8ed"/>
+<rect x="638" y="278" width="29" height="75" rx="2" fill="#397189"/>
+<rect x="645" y="291" width="15" height="27" rx="2" fill="#f4fafb"/><circle cx="652" cy="339" r="4" fill="#c4dde6"/>
+<rect x="678" y="276" width="29" height="77" rx="2" fill="#0b99c4"/><rect x="685" y="289" width="15" height="29" rx="2" fill="#fff"/><circle cx="692" cy="339" r="4" fill="#d2edf4"/>
+<rect x="720" y="283" width="28" height="70" rx="2" fill="#6b9bae"/>
+<rect x="726" y="296" width="15" height="22" rx="2" fill="#fff"/>
+<path d="M626 365H763M626 441H763" stroke="#7799aa" stroke-width="6"/>
+<rect x="637" y="378" width="115" height="48" rx="5" fill="#e7f0f4"/><rect x="680" y="394" width="30" height="6" rx="3" fill="#6b91a3"/>
+<rect x="637" y="453" width="115" height="50" rx="5" fill="#e7f0f4"/><rect x="680" y="470" width="30" height="6" rx="3" fill="#6b91a3"/>
+<path d="M632 521V540M756 521V540" stroke="#476f84" stroke-width="8"/>
+<!-- colleague at workstation, anonymous stylized figure -->
+<rect x="218" y="349" width="99" height="133" rx="27" fill="#638a9d"/>
+<path d="M267 470V544M230 549L267 537L305 549" fill="none" stroke="#355d74" stroke-width="9" stroke-linecap="round"/>
+<path d="M229 394V329Q228 302 253 294H281Q305 300 311 335L323 385Z" fill="#208eae"/>
+<rect x="254" y="277" width="25" height="29" rx="10" fill="#ce9676"/>
+<ellipse cx="266" cy="259" rx="29" ry="37" fill="#dfaf8d"/>
+<path d="M237 261Q225 217 258 216Q295 206 297 251L284 240L277 226Q262 247 237 246Z" fill="#233e50"/>
+<circle cx="276" cy="260" r="2.4" fill="#244557"/><path d="M277 278Q269 282 265 278" fill="none" stroke="#9f6553" stroke-width="2" stroke-linecap="round"/>
+<path d="M295 331L322 373L372 381" fill="none" stroke="#208eae" stroke-width="24" stroke-linecap="round"/><path d="M351 378L378 382" stroke="#dfaf8d" stroke-width="17" stroke-linecap="round"/>
+<!-- standing colleague collaborating -->
+<path d="M437 399L427 530H447L465 440L475 531H494L492 398Z" fill="#27495f"/>
+<path d="M424 532H446V543H414Q410 537 424 532M477 532H496L506 543H476Z" fill="#173d54"/>
+<path d="M425 310Q437 294 456 295H473Q491 301 495 327L505 402H417Z" fill="#fdfefe" stroke="#a7c2ce" stroke-width="2"/>
+<path d="M460 300L469 317L479 302" fill="#c4e5ed"/><path d="M466 318V391" stroke="#bed5df" stroke-width="2"/>
+<path d="M446 319L419 353L385 334" fill="none" stroke="#e1edf2" stroke-width="23" stroke-linecap="round"/><path d="M390 337L375 326" stroke="#ab785d" stroke-width="15" stroke-linecap="round"/>
+<rect x="452" y="276" width="22" height="29" rx="8" fill="#a5755c"/>
+<ellipse cx="463" cy="257" rx="26" ry="34" fill="#b9896b"/>
+<path d="M438 270Q418 230 443 219Q462 201 487 224Q504 246 488 285L480 274L481 239Q460 246 441 233Z" fill="#263c49"/>
+<circle cx="453" cy="258" r="2.3" fill="#173d54"/><path d="M452 277Q461 281 466 275" stroke="#7d5044" stroke-width="2" fill="none" stroke-linecap="round"/>
+<!-- shared desk and equipment -->
+<rect x="75" y="407" width="527" height="23" rx="5" fill="#426f85"/>
+<rect x="75" y="407" width="527" height="9" rx="4" fill="#6c96a8"/>
+<path d="M98 429V552M581 429V552" stroke="#42667b" stroke-width="15"/>
+<path d="M105 444H575" stroke="#a4c0cc" stroke-width="9"/>
+<rect x="173" y="287" width="151" height="97" rx="8" fill="#26495f"/>
+<rect x="181" y="295" width="135" height="77" rx="3" fill="#d8eef6"/>
+<rect x="189" y="303" width="43" height="61" rx="2" fill="#a7d3e4"/>
+<path d="M240 310H302M240 320H285M240 330H296" stroke="#6395aa" stroke-width="4"/>
+<path d="M242 357L254 345L265 350L281 337L302 343" stroke="#168bb0" stroke-width="3" fill="none"/>
+<path d="M239 383V398H259V383M222 400H276" fill="none" stroke="#355a70" stroke-width="6" stroke-linecap="round"/>
+<path d="M293 392H375L385 403H286Z" fill="#b3cdd7" stroke="#7296a6" stroke-width="2"/>
+<path d="M303 397H365" stroke="#f3f8fa" stroke-width="3" stroke-dasharray="4 3"/>
+<!-- mug only the handle changes -->
+<path d="M142 360H151Q165 372 151 384H142" fill="none" stroke="#3a7891" stroke-width="5"/><path d="M100 350H142V393Q121 406 100 393Z" fill="#fdfefe" stroke="#3a7891" stroke-width="3"/><ellipse cx="121" cy="350" rx="21" ry="5" fill="#a7d0df" stroke="#3a7891" stroke-width="3"/>
+<!-- desk papers unchanged -->
+<path d="M399 375L479 380L471 404L391 399Z" fill="#e7f3f8" stroke="#84aaba" stroke-width="2"/><path d="M412 384L463 387M409 391L449 394" stroke="#9fbfce" stroke-width="3"/>
+<!-- pencil count -->
+<path d="M531 373V332M569 373L578 331" stroke="#26738e" stroke-width="7" stroke-linecap="round"/>
+<path d="M551 370V324" stroke="#d7a54a" stroke-width="7" stroke-linecap="round"/><path d="M524 362H580L573 402H531Z" fill="#7ab5ca" stroke="#37758d" stroke-width="3"/><path d="M535 368L539 393M547 368V393M561 368L558 393M573 368L568 393" stroke="#a9d4e3" stroke-width="2"/>
+<!-- stationary frame bottom -->
+<rect x="25" y="558" width="154" height="22" rx="11" fill="#edf5f7"/><circle cx="41" cy="569" r="4" fill="#0c92b6"/><text x="54" y="573" fill="#466f82" font-family="sans-serif" font-size="10" letter-spacing="1.5">THE QUALITY WORKSPACE</text>
+</svg>

@@ -1,0 +1,10 @@
+type LevelState={found:string[];misses:string[];elapsed:number;feedback:string;endedBy:string|null};
+type Result={index:number;found:string[];score:number;elapsed:number;attempts:number;accuracy:number;endedBy:string|null};
+type GameState={players:string[];status:string;index:number;limits:number[];level:LevelState;results:Result[]};
+type GameView={status:string;index:number;level:LevelState;score:number;max:number;expected:number;remaining:number;accuracy:number;results:Result[];total:number;yourGame:boolean};
+export const meta:{game:string;minPlayers:number;maxPlayers:number};
+export function setup(players:string[]):GameState;
+export function validateAction(s:GameState,p:string,a:unknown):{ok:boolean;error?:string};
+export function applyAction(s:GameState,p:string,a:unknown):GameState;
+export function isGameOver(s:GameState):{over:boolean;winner?:string|null};
+export function viewFor(s:GameState,p:string):GameView;
