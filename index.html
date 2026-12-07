@@ -3,7 +3,7 @@
 <link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script type="module" src="client.js"></script>
 </head><body>
-<a class="skip" href="#main">Skip to content</a><header><a href="./" aria-label="Sonovision home"><img class="logo" src="assets/sonovision-logo.jpg" width="1440" height="320" alt="Sonovision — Ortec Group"></a><span class="campaign">Quality: Powering Performance.</span><span class="header-note">QUALITY WEEK / EMPLOYEE CHALLENGE</span><button id="show-leaderboard" class="secondary" style="margin-left:auto;font-size:10px;letter-spacing:1.2px;font-weight:700;padding:10px 18px">🏆 LEADERBOARD</button></header>
+<a class="skip" href="#main">Skip to content</a><header><a href="./" aria-label="Sonovision home"><img class="logo" src="assets/sonovision-logo.jpg" width="1440" height="320" alt="Sonovision — Ortec Group"></a><span class="campaign">Quality: Powering Performance.</span><span class="header-note">QUALITY WEEK / EMPLOYEE CHALLENGE</span></header>
 <main id="main">
 <section id="welcome"><div class="hero"><div><p class="eyebrow">OBSERVE. IDENTIFY. IMPROVE.</p><h1>DEFECT<br><span>HUNTER</span></h1><h2 class="subtitle">Spot the Difference</h2><p class="lead">Three challenges. Three difficulty levels.<br><strong>One quality mindset.</strong></p><p class="muted">See the detail. Follow the movement. Explore the world.</p><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px"><button id="start-session" class="primary">START SESSION <span aria-hidden="true">↗</span></button></div><p class="micro" style="margin-top:12px">15 differences · 1,500 possible points · No negative scoring</p></div><div class="hero-art"><div class="art-label">YOUR WORKPLACE. A NEW PERSPECTIVE.</div><img src="assets/easy-a.svg" width="800" height="600" alt="A modern illustrated workplace with colleagues and office equipment."><div class="art-caption">Every detail counts.<span>01 → 02 → 03</span></div></div></div><div id="level-cards" class="level-cards"></div><details class="accessibility"><summary>Controls & accessibility</summary><p>Easy and Medium: tap or click Scene B. Keyboard users can focus the scene, move a crosshair with arrow keys and select with Enter or Space. Hold Shift for precision. Hard: drag to rotate, pinch or scroll to zoom, and two-finger drag or right-drag to pan. Viewpoint and camera buttons offer alternatives. Reduced-motion mode uses step-by-step frames in Medium.</p><p>This is a visual activity, not an equivalent nonvisual puzzle. No personal information or results are stored. Replay uses the same controlled puzzles. Timer settings can be changed by your administrator in the supplied configuration file.</p></details></section>
 <section id="intro" hidden><div class="intro-panel"><p class="eyebrow" id="intro-step"></p><h2 id="intro-title" tabindex="-1"></h2><p id="intro-instruction" class="lead"></p><div id="intro-facts" class="intro-facts"></div><div id="intro-note" class="note"></div><label id="motion-option" class="toggle" hidden><input id="reduced-motion" type="checkbox"> Step-by-step motion mode</label><button id="start-level" class="primary">START LEVEL <span aria-hidden="true">↗</span></button><button id="intro-home" class="text-button">RETURN TO HOME</button></div></section>
@@ -28,13 +28,18 @@
 </dialog>
 
 <section id="session-results" hidden><p class="eyebrow">THREE CHALLENGES. ONE QUALITY MINDSET.</p><h2 id="achievement" tabindex="-1">Quality Champion</h2><p class="lead">Every observation is a step toward better performance.</p><div class="session-total"><div><b id="total-score">1500</b><span>ACCURACY POINTS / 1,500</span></div><div><b id="total-found">15 / 15</b><span>DIFFERENCES FOUND</span></div><div><b id="total-time">0s</b><span>ACTIVE COMPLETION TIME</span></div><div><b id="total-accuracy">100%</b><span>SELECTION ACCURACY</span></div></div><div id="scorecards" class="level-cards"></div><div class="takeaway"><h3>Quality: Powering Performance. Every detail counts.</h3><p>Check the details. Follow the process. Inspect the whole picture. Identifying discrepancies early helps prevent small issues from becoming bigger problems.</p><p class="micro">Accuracy is unique correct findings divided by all unique selections. Repeat clicks are ignored. No selections = 0%. Observation and obscured pauses are excluded from active time. No time bonus is applied.</p></div><div class="result-actions"><button id="return-home" class="secondary">RETURN TO HOME</button></div>
-<div id="leaderboard-section" style="margin-top:40px">
-<p class="eyebrow">LEADERBOARD</p>
-<h3 style="margin-bottom:18px">Top Scores</h3>
-<div id="leaderboard-table"><span style="color:var(--muted);font-size:13px">Loading…</span></div>
-</div>
 </section>
-</main><footer><span>SONOVISION / DEFECT HUNTER</span><span>Observe. Identify. Improve.</span></footer>
+</main><footer><span>SONOVISION / DEFECT HUNTER</span><span>Observe. Identify. Improve.</span><button id="admin-btn" aria-label="Admin" style="background:none;border:none;cursor:pointer;opacity:0.3;font-size:14px;padding:4px;min-height:0;color:var(--muted)">⚙</button></footer>
+<dialog id="admin-password-dialog">
+<p class="eyebrow">ADMIN ACCESS</p>
+<h3 style="margin-bottom:16px">Enter password</h3>
+<input id="admin-pass-input" type="password" placeholder="Password" style="display:block;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:5px;font:inherit;margin-bottom:8px">
+<p id="admin-pass-error" style="color:#a5540a;font-size:12px;min-height:18px"></p>
+<div style="display:flex;gap:10px;margin-top:8px">
+<button id="admin-pass-cancel" class="secondary">CANCEL</button>
+<button id="admin-pass-submit" class="primary" style="min-width:0">ENTER ↗</button>
+</div>
+</dialog>
 <dialog id="leaderboard-dialog" aria-labelledby="lb-title" style="max-width:700px;width:calc(100% - 32px);max-height:80vh;overflow-y:auto">
 <p class="eyebrow">TOP SCORES</p>
 <h3 id="lb-title" style="margin-bottom:18px">🏆 Leaderboard</h3>
