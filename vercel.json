@@ -1,7 +1,7 @@
 {
   "version": 2,
   "framework": null,
-  "buildCommand": "sed -i 's|YOUR_SUPABASE_URL|'\"$SUPABASE_URL\"'|g; s|YOUR_SUPABASE_ANON_KEY|'\"$SUPABASE_ANON_KEY\"'|g' index.html",
+  "buildCommand": "sed -i 's|YOUR_SUPABASE_URL|'\"$NEXT_PUBLIC_SUPABASE_URL\"'|g; s|YOUR_SUPABASE_ANON_KEY|'\"$NEXT_PUBLIC_SUPABASE_ANON_KEY\"'|g' index.html",
   "installCommand": "",
   "outputDirectory": "."
 }
