@@ -3,8 +3,8 @@ import {SETTINGS,LEVELS} from './config.js';
 import {renderMedium,bounds,hitAt,poses,verifyMedium} from './medium.js';
 const $=id=>document.getElementById(id),PLAYER='anonymous';
 const IS_PROD=location.hostname!=='localhost'&&location.hostname!=='127.0.0.1';
-const SUPABASE_URL='YOUR_SUPABASE_URL';
-const SUPABASE_ANON_KEY='YOUR_SUPABASE_ANON_KEY';
+const SUPABASE_URL=document.querySelector('meta[name=supabase-url]')?.content||'';
+const SUPABASE_ANON_KEY=document.querySelector('meta[name=supabase-anon-key]')?.content||'';
 let _sb=null;
 function getSb(){if(!_sb)_sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);return _sb;}
 let playerName='',playerDivision='';
